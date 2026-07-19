@@ -17,7 +17,21 @@
 - **Production API:** https://arbinexus-api.vercel.app
 - **Conviction Market Demo:** https://arbinexus-web.vercel.app/conviction-market
 
+Conviction market note: staking, resolution, and PnL in the current conviction flow are simulated for product validation. Real-money staking and settlement are not active.
+
 > `arbinexus-web.vercel.app` = visual dashboard · `arbinexus-api.vercel.app` = JSON API backend
+
+## Demo Flow
+
+- Explore markets in the web app.
+- Open a market and inspect YES/NO conviction, comments, and activity.
+- Stake simulated conviction on a startup thesis.
+- Generate or review AI insight for supporter and skeptic summaries.
+- Resolve the market in demo mode (admin-guarded).
+- Review wallet reputation and score breakdown.
+- View leaderboard rankings by signal quality.
+
+Safety note: Conviction staking, PnL, and settlement are simulated in the current demo.
 
 ---
 
@@ -138,6 +152,21 @@ The current MVP includes:
 - ✅ Solana Wallet Adapter integration (Phantom, Solflare, wallet-standard)
 - ✅ Multilingual landing page (English + Spanish)
 - ✅ Hardened security posture with CI audit workflow
+
+---
+
+## Presentation Materials
+
+- Demo script: [docs/demo-script.md](docs/demo-script.md)
+- Pitch deck outline: [docs/pitch-deck-outline.md](docs/pitch-deck-outline.md)
+- Technical architecture summary: [docs/technical-architecture-summary.md](docs/technical-architecture-summary.md)
+- Release readiness checklist: [docs/release-readiness-checklist.md](docs/release-readiness-checklist.md)
+- Solana-ready staking architecture: [docs/solana-staking-architecture.md](docs/solana-staking-architecture.md)
+- Screenshot checklist: [docs/screenshot-checklist.md](docs/screenshot-checklist.md)
+- Pitch visual map: [docs/pitch-visual-map.md](docs/pitch-visual-map.md)
+- Demo recording checklist: [docs/demo-recording-checklist.md](docs/demo-recording-checklist.md)
+- Judge handout: [docs/judge-handout.md](docs/judge-handout.md)
+- Judge handout (PDF-ready): [docs/judge-handout-pdf.md](docs/judge-handout-pdf.md)
 
 ---
 
