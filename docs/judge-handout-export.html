@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ArbiNexus Judge Handout</title>
+  <style>
+    @page { size: Letter; margin: 0.62in 0.68in; }
+    :root {
+      --ink: #0f172a;
+      --muted: #334155;
+      --line: #cbd5e1;
+      --brand: #0ea5e9;
+      --note-bg: #f0f9ff;
+      --note-border: #38bdf8;
+      --warn-bg: #fff7ed;
+      --warn-border: #fb923c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: Aptos, "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.38;
+      font-size: 10.6pt;
+      background: #ffffff;
+    }
+    .wrap { max-width: 8.5in; margin: 0 auto; }
+    .title {
+      margin: 0 0 4px;
+      font-size: 28px;
+      letter-spacing: 0.1px;
+      color: #0b1220;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .kicker {
+      margin: 8px 0 10px;
+      color: #334155;
+      font-size: 10.3pt;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 8px 0 9px;
+    }
+    h2 {
+      margin: 10px 0 6px;
+      font-size: 14.5px;
+      color: #0b1220;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 3px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    h3 {
+      margin: 8px 0 4px;
+      font-size: 12.5px;
+      color: #111827;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    p { margin: 5px 0; }
+    ul {
+      margin: 4px 0 7px 18px;
+      padding: 0;
+    }
+    li { margin: 2px 0; }
+    .callout {
+      border-left: 4px solid;
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin: 8px 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .callout .label {
+      font-weight: 700;
+      margin-bottom: 3px;
+      font-size: 10.8pt;
+    }
+    .note {
+      background: var(--note-bg);
+      border-color: var(--note-border);
+    }
+    .warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+    .links {
+      margin-top: 8px;
+      font-size: 9.8pt;
+      color: #334155;
+    }
+    a {
+      color: #075985;
+      text-decoration: underline;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="title">ArbiNexus</h1>
+    <p class="subtitle">Conviction Intelligence for Web3 Startup Validation</p>
+    <p class="kicker">One-page judge and reviewer brief for hackathons, accelerators, investors, and technical collaborators.</p>
+    <hr />
+
+    <h2>What ArbiNexus Is</h2>
+    <p>ArbiNexus is a conviction intelligence layer that helps Web3 founders validate startup ideas before building by turning early concepts into measurable conviction markets.</p>
+
+    <h2>Why It Matters</h2>
+    <ul>
+      <li>Founders often build before demand is validated.</li>
+      <li>Hackathons and accelerators generate many ideas, but few get measurable market conviction.</li>
+      <li>Early scouts and builders need structured signals to decide what deserves execution.</li>
+    </ul>
+
+    <h2>What The Product Does</h2>
+    <ul>
+      <li>Builders launch idea markets.</li>
+      <li>Scouts stake simulated YES or NO conviction.</li>
+      <li>AI summarizes supporter and skeptic signals.</li>
+      <li>Markets resolve in demo mode.</li>
+      <li>Wallets earn reputation from timing, accuracy, and conviction quality.</li>
+      <li>Leaderboard ranks scouts by signal quality.</li>
+    </ul>
+
+    <h2>What The Demo Proves</h2>
+    <ul>
+      <li>End-to-end flow from idea to conviction to resolution to ranking works.</li>
+      <li>Signals are explainable through score audit and transparency panels.</li>
+      <li>Admin-guarded controls support deterministic demo completion.</li>
+    </ul>
+
+    <h3>Demo Path</h3>
+    <ul>
+      <li>Home, Markets, Market detail, AI insight cards</li>
+      <li>Builder dashboard, Reputation profile, Leaderboard</li>
+      <li>Demo resolution controls, Solana-ready roadmap</li>
+    </ul>
+
+    <h2>Current Capabilities</h2>
+    <ul>
+      <li>Simulated conviction markets, AI insight fallback, Builder dashboard</li>
+      <li>Reputation engine, PnL simulation, Leaderboard</li>
+      <li>Demo/admin resolution flow, Score audit and explainability, CI and tests</li>
+    </ul>
+
+    <div class="callout note">
+      <div class="label">Release Status</div>
+      <p>Demo-ready and private-beta candidate for simulated conviction intelligence. Not production-ready for real-money staking until persistence, authentication, governance, Solana program implementation, and security audits are complete.</p>
+    </div>
+
+    <div class="callout warn">
+      <div class="label">Simulation Safety</div>
+      <p>Conviction staking is simulated. PnL is simulated. Market resolution is demo/admin controlled. No real-money staking or settlement is enabled.</p>
+    </div>
+
+    <h2>Solana-Native Roadmap</h2>
+    <ul>
+      <li>Market accounts, Position accounts, SPL/USDC staking, Escrow</li>
+      <li>DAO/oracle/milestone resolution, Programmatic settlement</li>
+      <li>Reputation indexing from Solana events</li>
+    </ul>
+
+    <h2>Why Now</h2>
+    <ul>
+      <li>AI agents and startup formation are accelerating.</li>
+      <li>Solana enables fast, low-cost market interactions.</li>
+      <li>Accelerators and hackathons need stronger idea-validation signals.</li>
+      <li>Builders need proof of demand before spending months building.</li>
+    </ul>
+
+    <h2>Final Ask and Next Milestone</h2>
+    <ul>
+      <li>Looking for feedback from Web3 builders, Solana ecosystem contributors, accelerators, and early scouts.</li>
+      <li>Next milestone: private beta with real startup ideas and controlled scout participation.</li>
+    </ul>
+
+    <p class="links">
+      Links: <a href="https://github.com/rigocrypto/arbinexus">GitHub Repository</a> · <a href="https://arbinexus-web.vercel.app/conviction-market">Conviction Market Demo</a> · <a href="https://youtu.be/G2c4WNlbrwI">Demo Video</a>
+    </p>
+  </main>
+</body>
+</html>

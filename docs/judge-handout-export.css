@@ -1,0 +1,124 @@
+@page {
+  size: Letter;
+  margin: 0.62in 0.7in 0.65in 0.7in;
+}
+
+:root {
+  --ink: #0f172a;
+  --muted: #334155;
+  --line: #cbd5e1;
+  --accent: #0ea5e9;
+  --note-bg: #f0f9ff;
+  --note-border: #38bdf8;
+  --warn-bg: #fff7ed;
+  --warn-border: #fb923c;
+}
+
+body {
+  font-family: "Aptos", "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  line-height: 1.4;
+  font-size: 10.8pt;
+  max-width: 8.5in;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 27px;
+  margin: 0 0 4px;
+  letter-spacing: 0.1px;
+}
+
+h2 {
+  font-size: 15.8px;
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+h2 + p {
+  margin-top: 4px;
+}
+
+h2,
+h3 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+h2 {
+  font-size: 15px;
+  color: #0b1220;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 4px;
+  margin-top: 14px;
+  margin-bottom: 8px;
+}
+
+h3 {
+  font-size: 12.6px;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+p {
+  margin: 6px 0;
+}
+
+ul {
+  margin: 5px 0 8px 18px;
+  padding: 0;
+}
+
+li {
+  margin: 2px 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 10px 0;
+}
+
+a {
+  color: #0369a1;
+  text-decoration: underline;
+  word-break: break-word;
+}
+
+.callout {
+  border-left: 4px solid;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin: 9px 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.callout-title {
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.callout.note {
+  background: var(--note-bg);
+  border-color: var(--note-border);
+}
+
+.callout.warning {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+}
+
+.callout p {
+  margin: 0;
+}
+
+section,
+blockquote,
+ul,
+p {
+  orphans: 3;
+  widows: 3;
+}
